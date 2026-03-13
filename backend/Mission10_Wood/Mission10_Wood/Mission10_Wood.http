@@ -1,0 +1,6 @@
+@Mission10_Wood_HostAddress = http://localhost:5113
+
+GET {{Mission10_Wood_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
